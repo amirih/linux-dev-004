@@ -1,5 +1,5 @@
 
-python code/main.py 2010-01-01 2026-12-31  10 20
+# python code/main.py 2010-01-01 2026-12-31  10 20
 python code/main.py 2010-01-15 2010-12-31  10 20 --text "CODING IS" --skip-weekends
 python code/main.py 2011-01-15 2011-12-31  10 20 --text "VERY FUN!" --skip-weekends
 python code/main.py 2012-01-15 2012-12-31  10 20 --text "RIGHT???" --skip-weekends
